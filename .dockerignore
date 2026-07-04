@@ -1,0 +1,14 @@
+.git
+.gitignore
+
+.idea
+.vscode
+
+node_modules
+vendor
+
+storage/logs
+storage/framework
+
+docker-compose.dev.yml
+docker-compose.prod.yml
